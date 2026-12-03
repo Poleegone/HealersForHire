@@ -5,6 +5,7 @@
 ## Author: Healers for Hire
 ## Version: @project-version@
 ## IconTexture: Interface\AddOns\Healers\Media\Icon
+## X-Curse-Project-ID: 1849061
 ## SavedVariables: HealersDB
 ## SavedVariablesPerCharacter: HealersCharDB
 ## OptionalDeps: NeedRoll
