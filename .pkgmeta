@@ -1,0 +1,7 @@
+package-as: Healers
+
+# Developer files that don't belong in the addon zip.
+# The packager already leaves out dotfiles (.git, .github, .gitignore, .pkgmeta).
+ignore:
+  - tools
+  - curseforge

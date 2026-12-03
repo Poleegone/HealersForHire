@@ -1,0 +1,39 @@
+## Interface: 16001
+## Title: Healers for Hire
+## Notes: Hire healers for dungeons, for gold. Browse healers, book, split the bill and share wishlists. Type /h4h
+## Category: Group Finder
+## Author: Healers for Hire
+## Version: @project-version@
+## IconTexture: Interface\AddOns\Healers\Media\Icon
+## SavedVariables: HealersDB
+## SavedVariablesPerCharacter: HealersCharDB
+## OptionalDeps: NeedRoll
+
+# Files load in this order and share one private table (the second value of ...).
+# Logic first (no frames needed), then UI. tools/ is never loaded by the game.
+
+Core.lua
+Data\Dungeons.lua
+Comm.lua
+Community.lua
+Ads.lua
+Market.lua
+Wishlist.lua
+Contracts.lua
+Ledger.lua
+Ratings.lua
+Violations.lua
+LootBanner.lua
+
+UI\Theme.lua
+UI\Widgets.lua
+UI\Toasts.lua
+UI\Main.lua
+UI\Browse.lua
+UI\BookDialog.lua
+UI\MyPost.lua
+UI\Contracts.lua
+UI\PactRecord.lua
+UI\Settings.lua
+UI\Minimap.lua
+UI\Welcome.lua

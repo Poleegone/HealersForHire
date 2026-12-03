@@ -1,0 +1,23 @@
+# Editor settings (contain local paths)
+.vscode/
+*.code-workspace
+
+# CurseForge page kit: page notes and generated images (rebuild with tools/make_media.py)
+curseforge/
+
+# Packager output
+.release/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Scratch
+*.bak
+*.log
+*.tmp

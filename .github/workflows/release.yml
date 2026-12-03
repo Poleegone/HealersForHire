@@ -1,0 +1,27 @@
+# Pushing a tag builds the addon zip and uploads it to CurseForge and GitHub Releases.
+#   v1.0.0          -> release
+#   v1.0.1-beta1    -> beta
+#   v1.0.1-alpha1   -> alpha
+# Needs the repository secret CF_API_KEY and "## X-Curse-Project-ID" in Healers.toc.
+name: Package and release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write  # create the GitHub release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      CF_API_KEY: ${{ secrets.CF_API_KEY }}
+      GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # the packager builds the changelog from history
+
+      - uses: BigWigsMods/packager@v2
